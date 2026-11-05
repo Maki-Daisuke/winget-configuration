@@ -137,6 +137,22 @@ properties:
 
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       directives:
+        description: CoreUtils
+        allowPrerelease: true
+      settings:
+        id: Microsoft.Coreutils
+        source: winget
+
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      directives:
+        description: Which
+        allowPrerelease: true
+      settings:
+        id: GnuWin32.Which
+        source: winget
+
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      directives:
         description: GnuWin32 grep
         allowPrerelease: true
       settings:
