@@ -225,6 +225,14 @@ properties:
         id: Python.Python.3.11
         source: winget
 
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      directives:
+        description: Install uv
+        allowPrerelease: true
+      settings:
+        id: astral-sh.uv
+        source: winget
+
     # Microsoft Apps
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       directives:
