@@ -299,6 +299,23 @@ properties:
         id: Google.GoogleDrive
         source: winget
 
+    # Backup tool
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      directives:
+        description: Install Restic
+        allowPrerelease: true
+      settings:
+        id: restic.restic
+        source: winget
+
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      directives:
+        description: Install Restic-mount
+        allowPrerelease: true
+      settings:
+        id: Yanother.restic-mount
+        source: winget
+
     # Communication
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       directives:
