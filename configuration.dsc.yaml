@@ -127,10 +127,10 @@ properties:
 
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       directives:
-        description: Install Ubuntu 22.04 LTS (WSL)
+        description: Install Ubuntu 24.04 LTS (WSL)
         allowPrerelease: true
       settings:
-        id: Canonical.Ubuntu.2204
+        id:  Canonical.Ubuntu.2404
         source: winget
 
     # SCM
